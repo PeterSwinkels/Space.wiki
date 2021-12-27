@@ -1,0 +1,1 @@
+Should work okay, just don't expect anything too spectacular.
